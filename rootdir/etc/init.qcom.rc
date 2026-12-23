@@ -26,10 +26,9 @@
 #
 
 import init.qcom.usb.rc
-import init.target.rc
-import init.carrier.rc
 
 on init
+    mkdir /efs 0771 system radio
     # Shims
     export LD_SHIM_LIBS /system/lib/libril.so|libril_shim.so:/system/lib/libcrypto.so|libboringssl-compat.so
 
@@ -407,7 +406,6 @@ on fs
 
     chown system radio /efs
     chmod 0771 /efs
-    rm -rf /efs/dmverity
     restorecon -R /efs
 
 # fm_radio

@@ -1,7 +1,6 @@
 # Ramdisk
 PRODUCT_PACKAGES += \
 	fstab.qcom \
-	init.carrier.rc \
 	init.class_main.sh \
 	init.qcom.bt.sh \
 	init.qcom.uicc.sh \
@@ -14,5 +13,4 @@ PRODUCT_PACKAGES += \
 	init.qcom.fm.sh \
 	init.qcom.sh \
 	init.recovery.qcom.rc \
-	twrp.fstab \
 	ueventd.qcom.rc
